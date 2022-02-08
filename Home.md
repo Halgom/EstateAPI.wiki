@@ -22,17 +22,22 @@ GET /api/estates/
 
 * #### Filtres de recherche
 
-| Paramètre | Type     | Description                    | Détails                       |
-|:----------|:---------|:-------------------------------|:------------------------------|
-| `typeId`  | `number` | Type de bien immobilier        | [voir annexe](#code-mutation) |
-| `mutCode` | `number` | Nature de la transaction       | [voir annexe](#type-de-bien)  |
-| `rooms`   | `number` | Nombre de pièces principales   |                               |
-| `limit`   | `number` | Limiter le nombre de résultats |                               |
+| Paramètre    | Type     | Description                          | Détails                       |
+|:-------------|:---------|:-------------------------------------|:------------------------------|
+| `typeId`     | `number` | Type de bien immobilier              | [voir annexe](#code-mutation) |
+| `mutCode`    | `number` | Nature de la transaction             | [voir annexe](#type-de-bien)  |
+| `nbRoomsMin` | `number` | Nombre minimum de pièces principales |                               |
+| `nbRoomsMax` | `number` | Nombre maximum de pièces principales |                               |
+| `priceMin`   | `number` | Prix minimum                         |                               |
+| `priceMax`   | `number` | Prix maximum                         |                               |
+| `areaMin`    | `number` | Surface bâti minimum                 |                               |
+| `areaMax`    | `number` | Surface bâti maximum                 |                               |
+| `limit`      | `number` | Limiter le nombre de résultats       |                               |
 
 ### Exemple de requête
 
 ```http request
-GET /api/estates/?location=5.131365,46.212796&range=200&typeId=1&mutCode=4&limit=20
+GET /api/estates/?location=5.131365,46.212796&range=200&areaMin=70&nbRoomsMin=3&limit=20
 ```
 
 ## Annexes
