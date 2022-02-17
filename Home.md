@@ -44,6 +44,6 @@ GET /api/estates/?location=5.131365,46.212796&range=200&type_bien=1,1,0,0&nombre
 
 #### Exemple
 pour sélectionner uniquement les maisons et les appartements
-```http request
+```
 &type_bien=1,1,0,0
 ```
