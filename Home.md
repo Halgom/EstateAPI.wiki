@@ -15,18 +15,18 @@ GET /api/estates/
 
 * #### Filtres de recherche
 
-| Paramètre                       | Type     | Description                          | Détails                 |
-|:--------------------------------|:---------|:-------------------------------------|:------------------------|
-| `type_bien`                     | `array`  | Type de bien immobilier              | [voir annexe](#annexes) |
-| `nombre_pieces_principales_min` | `number` | Nombre minimum de pièces principales |                         |
-| `nombre_pieces_principales_max` | `number` | Nombre maximum de pièces principales |                         |
-| `valeur_fonciere_min`           | `number` | Prix minimum                         |                         |
-| `valeur_fonciere_max`           | `number` | Prix maximum                         |                         |
-| `surface_reelle_bati_min`       | `number` | Surface bâti minimum                 |                         |
-| `surface_reelle_bati_max`       | `number` | Surface bâti maximum                 |                         |
-| `surface_terrain_min`           | `number` | Surface terrain minimum              |                         |
-| `surface_terrain_max`           | `number` | Surface terrain maximum              |                         |
-| `limit`                         | `number` | Limiter le nombre de résultats       |                         |
+| Paramètre                       | Type     | Description                          | Détails                      |
+|:--------------------------------|:---------|:-------------------------------------|:-----------------------------|
+| `type_bien`                     | `array`  | Type de bien immobilier              | [voir annexe](#type-de-bien) |
+| `nombre_pieces_principales_min` | `number` | Nombre minimum de pièces principales |                              |
+| `nombre_pieces_principales_max` | `number` | Nombre maximum de pièces principales |                              |
+| `valeur_fonciere_min`           | `number` | Prix minimum                         |                              |
+| `valeur_fonciere_max`           | `number` | Prix maximum                         |                              |
+| `surface_reelle_bati_min`       | `number` | Surface bâti minimum                 |                              |
+| `surface_reelle_bati_max`       | `number` | Surface bâti maximum                 |                              |
+| `surface_terrain_min`           | `number` | Surface terrain minimum              |                              |
+| `surface_terrain_max`           | `number` | Surface terrain maximum              |                              |
+| `limit`                         | `number` | Limiter le nombre de résultats       |                              |
 
 ### Exemple de requête
 
